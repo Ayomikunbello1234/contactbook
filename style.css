@@ -1,0 +1,49 @@
+.contact { display: grid; gap: 20px; 
+    background-color: rgb(111, 111, 218);
+    padding: 40px 50px;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 20px;
+
+}
+input{
+width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+}
+
+button{
+    justify-items: center;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(111, 111, 218);
+    color: white;
+    cursor: pointer;
+
+}
+
+#button:hover{
+    transform: scale(1.1);
+}
+
+table{
+    border: 2px solid  rgb(111, 111, 218);
+    width: 70%;
+    border-collapse: collapse;
+}
+table th, td{
+    border: 2px solid blue;
+    padding: 10px;
+    text-align: left;
+}
+
+.storage{
+    display: flex;
+    margin: 40px auto;
+    justify-content: center;
+}
